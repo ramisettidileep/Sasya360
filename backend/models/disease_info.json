@@ -1,0 +1,154 @@
+{
+  "Apple___Apple_scab": {
+    "description": "A fungal disease caused by Venturia inaequalis that produces olive-green to black spots on leaves and fruit, sometimes causing premature leaf drop.",
+    "treatment": "Apply fungicide sprays starting at bud break and continuing through wet spring weather, remove and destroy fallen leaves in autumn, and prune for better air circulation. Resistant apple varieties are available if replanting."
+  },
+  "Apple___Black_rot": {
+    "description": "A fungal disease caused by Botryosphaeria obtusa that causes purple-bordered 'frog-eye' leaf spots, cankers on branches, and rotting fruit.",
+    "treatment": "Prune out dead, diseased, or cankered wood during dormancy, remove mummified fruit from the tree and ground, and apply fungicide during the growing season starting at petal fall."
+  },
+  "Apple___Cedar_apple_rust": {
+    "description": "A fungal disease requiring both apple and cedar/juniper trees to complete its life cycle, producing yellow-orange spots on apple leaves and fruit.",
+    "treatment": "Remove nearby cedar/juniper trees if feasible (they host the disease in winter), apply fungicide from pink bud stage through several weeks after petal fall, and consider rust-resistant apple varieties."
+  },
+  "Apple___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring and standard care practices: balanced fertilization, adequate watering, and routine pruning for airflow."
+  },
+  "Blueberry___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Maintain acidic, well-drained soil, consistent moisture, and monitor periodically for early signs of common blueberry diseases like mummy berry or leaf spot."
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "description": "A fungal disease caused by Podosphaera clandestina that coats leaves and shoots with a white, powdery fungal growth, stunting new growth.",
+    "treatment": "Apply sulfur-based or other labeled fungicides at the first sign of infection, prune to improve air circulation, and avoid excess nitrogen fertilization which encourages susceptible new growth."
+  },
+  "Cherry_(including_sour)___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring, proper pruning for airflow, and balanced watering and fertilization."
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "description": "A fungal disease caused by Cercospora zeae-maydis producing narrow, rectangular gray-to-tan lesions along the leaf veins, which can merge and reduce photosynthetic area.",
+    "treatment": "Rotate crops away from corn for at least one season, choose resistant hybrids, till under crop residue to reduce overwintering spores, and apply foliar fungicide if disease pressure is high."
+  },
+  "Corn_(maize)___Common_rust_": {
+    "description": "A fungal disease caused by Puccinia sorghi that produces small, reddish-brown, elongated pustules on both leaf surfaces.",
+    "treatment": "Plant resistant hybrids, and apply fungicide if rust appears early and spreads rapidly on susceptible plants, particularly before tasseling."
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "description": "A fungal disease caused by Exserohilum turcicum that produces long, elliptical, gray-green to tan lesions on the leaves.",
+    "treatment": "Rotate crops, till under infected residue, plant resistant hybrids, and apply fungicide when lesions appear before or during early tasseling on susceptible hybrids."
+  },
+  "Corn_(maize)___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring, appropriate crop rotation, and balanced fertilization."
+  },
+  "Grape___Black_rot": {
+    "description": "A fungal disease caused by Guignardia bidwellii that produces small brown leaf spots and can rot developing grape berries into hardened black 'mummies'.",
+    "treatment": "Remove mummified berries and infected leaves, prune for airflow, and apply fungicide from early shoot growth through berry development, especially during wet weather."
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "description": "A fungal trunk disease complex that causes a 'tiger-stripe' pattern of dead tissue between leaf veins and can lead to sudden vine collapse.",
+    "treatment": "There is no cure once a vine is infected; remove and destroy severely affected wood or vines, avoid pruning wounds during wet weather, and protect pruning cuts with a wound sealant."
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "description": "A fungal disease caused by Pseudocercospora vitis (Isariopsis) producing angular brown spots on grape leaves that can cause early defoliation.",
+    "treatment": "Remove fallen infected leaves, improve canopy airflow through pruning, and apply fungicide during the growing season if conditions are humid."
+  },
+  "Grape___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring, canopy management for airflow, and balanced watering and fertilization."
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "description": "A serious bacterial disease spread by the Asian citrus psyllid, causing blotchy yellow mottling on leaves, stunted growth, and bitter, misshapen fruit. There is no cure.",
+    "treatment": "Remove and destroy infected trees to prevent spread, control the psyllid vector with appropriate insecticides, and plant only certified disease-free nursery stock."
+  },
+  "Peach___Bacterial_spot": {
+    "description": "A bacterial disease caused by Xanthomonas arboricola that produces small, dark, water-soaked spots on leaves and fruit, which can cause leaves to yellow and drop.",
+    "treatment": "Apply copper-based bactericides during dormancy and early season, avoid overhead irrigation, and prune for better air circulation. Resistant varieties are available."
+  },
+  "Peach___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring, appropriate pruning, and balanced watering and fertilization."
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "description": "A bacterial disease caused by Xanthomonas species producing small, dark, water-soaked spots on leaves and fruit that can merge and cause defoliation.",
+    "treatment": "Use disease-free seed and transplants, apply copper-based bactericides preventively, avoid overhead watering, and rotate crops away from peppers and tomatoes for at least a year."
+  },
+  "Pepper,_bell___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring, balanced watering, and appropriate fertilization."
+  },
+  "Potato___Early_blight": {
+    "description": "A fungal disease caused by Alternaria solani producing dark brown spots with concentric rings ('target spot' pattern) on lower, older leaves first.",
+    "treatment": "Remove infected foliage, rotate crops, ensure adequate plant spacing for airflow, and apply fungicide starting when symptoms first appear."
+  },
+  "Potato___Late_blight": {
+    "description": "A fast-spreading disease (caused by the oomycete Phytophthora infestans) producing dark, water-soaked lesions on leaves that can rapidly destroy foliage and tubers, especially in cool, wet conditions.",
+    "treatment": "Destroy infected plants promptly, avoid overhead irrigation, ensure good drainage and airflow, and apply fungicide preventively in humid weather. This disease spreads fast, so act quickly if suspected."
+  },
+  "Potato___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring, proper hilling, and balanced watering and fertilization."
+  },
+  "Raspberry___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring, proper pruning of old canes, and balanced watering and fertilization."
+  },
+  "Soybean___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring, appropriate crop rotation, and balanced fertilization."
+  },
+  "Squash___Powdery_mildew": {
+    "description": "A fungal disease producing white, powdery patches on leaves and stems, which can reduce yield if it spreads extensively.",
+    "treatment": "Apply sulfur- or potassium bicarbonate-based fungicides at first sign of infection, improve airflow by spacing plants properly, and water at the base rather than overhead."
+  },
+  "Strawberry___Leaf_scorch": {
+    "description": "A fungal disease caused by Diplocarpon earlianum that produces small purple spots on leaves which enlarge and can cause leaf edges to look scorched or dry.",
+    "treatment": "Remove infected leaves after harvest, avoid overhead watering, ensure good airflow between plants, and apply fungicide if the disease is severe or recurring."
+  },
+  "Strawberry___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring, proper spacing, and balanced watering and fertilization."
+  },
+  "Tomato___Bacterial_spot": {
+    "description": "A bacterial disease causing small, dark, water-soaked spots on leaves, stems, and fruit that can merge and cause significant defoliation.",
+    "treatment": "Use certified disease-free seed and transplants, apply copper-based bactericides preventively, avoid overhead watering, and rotate crops away from tomatoes and peppers."
+  },
+  "Tomato___Early_blight": {
+    "description": "A fungal disease caused by Alternaria solani producing dark spots with concentric rings on older, lower leaves first, which can progress upward.",
+    "treatment": "Remove and destroy infected lower leaves, mulch to reduce soil splash, stake plants for airflow, and apply fungicide starting at first symptoms."
+  },
+  "Tomato___Late_blight": {
+    "description": "A fast-spreading disease caused by the oomycete Phytophthora infestans producing large, water-soaked, grayish-green lesions that can destroy plants within days in cool, humid weather.",
+    "treatment": "Remove and destroy infected plants immediately, avoid overhead irrigation, ensure good spacing and airflow, and apply preventive fungicide during humid conditions."
+  },
+  "Tomato___Leaf_Mold": {
+    "description": "A fungal disease caused by Passalora fulva common in humid greenhouse conditions, producing pale green-to-yellow spots on upper leaf surfaces with olive-green mold underneath.",
+    "treatment": "Improve ventilation and reduce humidity, avoid overhead watering, remove infected leaves, and apply fungicide labeled for leaf mold if conditions remain favorable for disease."
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "description": "A fungal disease caused by Septoria lycopersici producing small, circular spots with dark borders and light gray centers, usually starting on lower leaves.",
+    "treatment": "Remove infected lower leaves, mulch to prevent soil splash, avoid overhead watering, rotate crops, and apply fungicide if the disease progresses up the plant."
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "description": "Damage from Tetranychus urticae, a tiny pest (not a disease pathogen) that causes stippled yellowing on leaves and fine webbing, especially in hot, dry conditions.",
+    "treatment": "Spray plants with water to dislodge mites, use insecticidal soap or miticides if infestation is heavy, and introduce natural predators like predatory mites where feasible."
+  },
+  "Tomato___Target_Spot": {
+    "description": "A fungal disease caused by Corynespora cassiicola producing brown, target-like concentric-ringed spots on leaves, stems, and fruit.",
+    "treatment": "Remove infected foliage, improve airflow through pruning and spacing, avoid overhead watering, and apply fungicide during humid periods."
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "description": "A viral disease spread by whiteflies causing upward curling and yellowing of leaves, stunted growth, and reduced fruit yield. There is no cure once infected.",
+    "treatment": "Remove and destroy infected plants, control whitefly populations with insecticides or reflective mulches, use virus-resistant tomato varieties, and use row covers to protect young plants."
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "description": "A viral disease causing mottled light and dark green patterns on leaves, leaf curling, and stunted growth. There is no cure once infected.",
+    "treatment": "Remove and destroy infected plants, disinfect tools between plants, wash hands after handling tobacco products before touching plants, and use resistant varieties where available."
+  },
+  "Tomato___healthy": {
+    "description": "No disease detected. The leaf appears healthy with normal color and structure.",
+    "treatment": "Continue regular monitoring, staking or caging for airflow, and balanced watering and fertilization."
+  }
+}

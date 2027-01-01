@@ -1,0 +1,424 @@
+/* ============================================================
+   Sasya360 — design tokens
+   Palette: deep canopy green, turmeric gold, soil brown, warm husk
+   background, rust/blight red for alerts. Deliberately not the
+   cream+terracotta or near-black+neon AI-template defaults.
+   ============================================================ */
+
+:root {
+  --soil: #2B2118;
+  --canopy: #1F5D3A;
+  --canopy-dark: #163F27;
+  --sprout: #7CB342;
+  --turmeric: #E0A527;
+  --husk: #F3EEDD;
+  --husk-deep: #E9E1C8;
+  --blight: #C1440E;
+  --paper: #FFFDF7;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Work Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  --radius-lg: 28px;
+  --radius-md: 16px;
+  --shadow-soft: 0 12px 32px rgba(43, 33, 24, 0.10);
+}
+
+* { box-sizing: border-box; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
+
+body {
+  margin: 0;
+  background: var(--husk);
+  color: var(--soil);
+  font-family: var(--font-body);
+  line-height: 1.5;
+}
+
+.hidden { display: none !important; }
+
+/* ---------------- Topbar ---------------- */
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 32px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--husk-deep);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-ring {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  animation: spin 18s linear infinite;
+}
+.brand-ring svg { width: 100%; height: 100%; }
+.brand-ring circle {
+  fill: none;
+  stroke: var(--canopy);
+  stroke-width: 6;
+  stroke-dasharray: 10 9;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.brand-word {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 26px;
+  color: var(--canopy-dark);
+  letter-spacing: -0.01em;
+}
+.brand-word.small { font-size: 18px; }
+
+.brand-360 {
+  color: var(--turmeric);
+  font-variant-numeric: tabular-nums;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.lang-switch {
+  display: flex;
+  border: 1px solid var(--husk-deep);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.lang-btn {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--soil);
+  cursor: pointer;
+}
+.lang-btn.is-active { background: var(--canopy); color: var(--paper); }
+
+.expo-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sprout);
+  border: 1px solid var(--sprout);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* ---------------- Hero / Scan ---------------- */
+
+.scan-section {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 56px 24px 24px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--canopy);
+  margin: 0 0 14px;
+}
+
+.scan-title {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: var(--soil);
+}
+
+.scan-sub {
+  font-size: 16px;
+  color: #55493A;
+  max-width: 480px;
+  margin: 0 auto 40px;
+}
+
+.scanner {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.scan-ring {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--soil);
+  box-shadow: var(--shadow-soft), 0 0 0 6px var(--paper), 0 0 0 8px var(--husk-deep);
+}
+
+.scan-ring video,
+.scan-ring #captured-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scan-line {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--turmeric), transparent);
+  top: 0;
+  opacity: 0;
+  box-shadow: 0 0 12px 2px var(--turmeric);
+}
+
+.scan-line.is-scanning {
+  opacity: 1;
+  animation: sweep 1.4s ease-in-out infinite;
+}
+
+@keyframes sweep {
+  0% { top: 8%; }
+  50% { top: 92%; }
+  100% { top: 8%; }
+}
+
+.ring-dashes {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px dashed rgba(224, 165, 39, 0.55);
+  pointer-events: none;
+}
+
+.scan-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 13px 26px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:focus-visible { outline: 3px solid var(--turmeric); outline-offset: 2px; }
+
+.btn-primary {
+  background: var(--canopy);
+  color: var(--paper);
+  box-shadow: 0 8px 20px rgba(31, 93, 58, 0.28);
+}
+.btn-secondary {
+  background: var(--paper);
+  color: var(--soil);
+  border: 1px solid var(--husk-deep);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--canopy);
+  text-decoration: underline;
+}
+
+.status-message {
+  margin-top: 18px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  min-height: 18px;
+  color: var(--blight);
+}
+.status-message.is-info { color: var(--canopy); }
+
+/* ---------------- Results ---------------- */
+
+.results {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 8px 24px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.panel, .diagnosis-card, .severity-block {
+  background: var(--paper);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-soft);
+}
+
+.diagnosis-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.confidence-ring {
+  flex-shrink: 0;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: conic-gradient(var(--canopy) 0deg, var(--husk-deep) 0deg);
+  position: relative;
+}
+.confidence-ring::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: var(--paper);
+}
+.confidence-ring span {
+  position: relative;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--canopy-dark);
+}
+
+.diagnosis-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--sprout);
+  margin: 0 0 4px;
+}
+.diagnosis-text h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  margin: 0 0 6px;
+  color: var(--soil);
+}
+.diagnosis-text p { margin: 0; color: #55493A; font-size: 14px; }
+
+.severity-header {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+  color: var(--soil);
+}
+.severity-bar {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--husk-deep);
+  overflow: hidden;
+}
+.severity-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--sprout), var(--turmeric), var(--blight));
+  transition: width 0.6s ease;
+}
+
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 620px) {
+  .grid-two { grid-template-columns: 1fr; }
+}
+
+.panel h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  margin: 0 0 10px;
+  color: var(--canopy-dark);
+}
+.panel p { margin: 0; font-size: 14px; color: #4A3F31; }
+
+.pesticide-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 620px) {
+  .pesticide-columns { grid-template-columns: 1fr; }
+}
+.pesticide-col-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--sprout);
+  margin: 0 0 8px;
+}
+.pesticide-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.pesticide-list li {
+  background: var(--husk);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  font-size: 13px;
+}
+.pesticide-list li .pest-name { font-weight: 600; display: block; margin-bottom: 2px; }
+.pesticide-list li .pest-note { color: #6B5D4A; font-size: 12px; }
+
+.safety-note {
+  margin-top: 16px;
+  font-size: 12px;
+  color: var(--blight);
+  border-top: 1px dashed var(--husk-deep);
+  padding-top: 12px;
+}
+
+.shops-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.shops-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--husk);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  font-size: 13px;
+}
+.shops-empty { color: #6B5D4A; font-style: italic; background: transparent !important; padding: 0 !important; }
+.shop-name { font-weight: 600; }
+.shop-address { color: #6B5D4A; font-size: 12px; }
+
+/* ---------------- Footer ---------------- */
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 28px;
+  color: #6B5D4A;
+  font-size: 13px;
+}

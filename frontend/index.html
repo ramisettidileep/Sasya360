@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sasya360 — Crop Disease Diagnosis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-ring" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/></svg>
+      </span>
+      <span class="brand-word">Sasya<span class="brand-360">360</span></span>
+    </div>
+    <div class="topbar-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn is-active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="te">తె</button>
+        <button class="lang-btn" data-lang="hi">हि</button>
+      </div>
+      <span class="expo-tag">Expo Demo</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / SCAN -->
+    <section class="scan-section">
+      <p class="eyebrow" data-i18n="eyebrow">Point. Scan. Protect.</p>
+      <h1 class="scan-title" data-i18n="heroTitle">Show me the leaf.</h1>
+      <p class="scan-sub" data-i18n="heroSub">Sasya360 reads the leaf, names the disease, and tells you exactly what to do about it — in under a second.</p>
+
+      <div class="scanner">
+        <div class="scan-ring">
+          <video id="video" autoplay playsinline muted></video>
+          <canvas id="canvas" class="hidden"></canvas>
+          <img id="captured-preview" class="hidden" alt="Captured leaf" />
+          <div class="scan-line" id="scan-line"></div>
+          <div class="ring-dashes" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="scan-controls">
+        <button id="btn-capture" class="btn btn-primary" data-i18n="capture">Capture leaf</button>
+        <label class="btn btn-secondary" for="file-input" data-i18n="upload">Upload photo</label>
+        <input type="file" id="file-input" accept="image/*" class="hidden" />
+        <button id="btn-retry" class="btn btn-ghost hidden" data-i18n="retry">Scan another</button>
+      </div>
+
+      <p id="status-message" class="status-message" aria-live="polite"></p>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="results" class="results hidden">
+
+      <div class="diagnosis-card">
+        <div class="confidence-ring" id="confidence-ring">
+          <span id="confidence-value">0%</span>
+        </div>
+        <div class="diagnosis-text">
+          <p class="diagnosis-label" data-i18n="diagnosisLabel">Diagnosis</p>
+          <h2 id="disease-name">—</h2>
+          <p id="disease-description"></p>
+        </div>
+      </div>
+
+      <div class="severity-block">
+        <div class="severity-header">
+          <span data-i18n="severity">Severity</span>
+          <span id="severity-label">—</span>
+        </div>
+        <div class="severity-bar"><div id="severity-fill" class="severity-fill"></div></div>
+      </div>
+
+      <div class="grid-two">
+        <div class="panel">
+          <h3 data-i18n="precautionsTitle">Precautions</h3>
+          <p id="treatment-text"></p>
+        </div>
+        <div class="panel" id="weather-panel">
+          <h3 data-i18n="weatherTitle">Spraying conditions</h3>
+          <p id="weather-text" data-i18n="weatherPending">Share your location to check spraying conditions.</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3 data-i18n="pesticidesTitle">Suggested treatment</h3>
+        <div class="pesticide-columns">
+          <div>
+            <p class="pesticide-col-label" data-i18n="organic">Organic option</p>
+            <ul id="pesticide-organic" class="pesticide-list"></ul>
+          </div>
+          <div>
+            <p class="pesticide-col-label" data-i18n="chemical">Chemical option</p>
+            <ul id="pesticide-chemical" class="pesticide-list"></ul>
+          </div>
+        </div>
+        <p id="safety-note" class="safety-note"></p>
+      </div>
+
+      <div class="panel">
+        <h3 data-i18n="shopsTitle">Nearby agri shops</h3>
+        <ul id="shops-list" class="shops-list">
+          <li class="shops-empty" data-i18n="shopsPending">Share your location to find nearby shops.</li>
+        </ul>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="brand-word small">Sasya<span class="brand-360">360</span></span>
+    <span data-i18n="footerTag">Full-circle care for every crop.</span>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
